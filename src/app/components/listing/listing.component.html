@@ -1,0 +1,28 @@
+<div class="listing-root">
+    <div class="search-row">
+        <input [(ngModel)]="search" placeholder="Search rewards" aria-label="Search" />
+        <button class="sort-btn" (click)="SortPanel()">Sort ⌄</button>
+    </div>
+
+
+    <div class="columns">
+        <div class="col left">
+            <app-sidebar [categories]="categories"></app-sidebar>
+        </div>
+
+
+        <div class="col right">
+            <div class="list-head">
+                <h2>Rewards</h2>
+                <div class="helper">Showing {{ filteredRewards.length }} items</div>
+            </div>
+
+
+            <div class="cards">
+                <app-reward-card *ngFor="let r of filteredRewards" [reward]="r"></app-reward-card>
+            </div>
+        </div>
+    </div>
+
+
+</div>

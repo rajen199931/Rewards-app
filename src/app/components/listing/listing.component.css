@@ -1,0 +1,63 @@
+.listing-root {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.search-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.search-row input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid white;
+    border-radius: 6px;
+}
+
+.sort-btn {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid wheat;
+    background: white;
+    cursor: pointer;
+}
+
+
+.columns {
+    display: flex;
+    gap: 16px;
+}
+
+.col.left {
+    width: 260px;
+}
+
+.col.right {
+    flex: 1;
+}
+
+.list-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+
+@media (max-width:900px) {
+    .columns {
+        flex-direction: column;
+    }
+
+    .col.left {
+        width: 100%;
+    }
+}

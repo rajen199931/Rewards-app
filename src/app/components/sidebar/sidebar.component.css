@@ -1,0 +1,29 @@
+.sidebar {
+    background: white;
+    padding: 16px;
+    border-radius: 6px;
+    border: 1px solid blueviolet;
+}
+
+.sidebar h3 {
+    margin-top: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
+.sidebar li {
+    padding: 6px 0;
+    border-bottom: 1px dashed white;
+}
+
+.chip {
+    display: inline-block;
+    padding: 6px 8px;
+    border: 1px solid white;
+    border-radius: 12px;
+    margin: 6px 4px 0 0;
+}

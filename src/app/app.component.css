@@ -1,0 +1,35 @@
+:host {
+    display: block;
+    min-height: 100vh;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content-wrap {
+    flex: 1;
+    padding: 16px;
+    background: blanchedalmond;
+}
+
+.app-footer {
+    background: #fff;
+    border-top: 1px solid rebeccapurple;
+    padding: 12px 20px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    margin-right: 8px;
+}
